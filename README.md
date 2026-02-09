@@ -30,6 +30,7 @@ And for production build :
 * VueJS : 3.0.0
 * Tailwind CSS : 2.0.2
 * Material Icons from Google
+* test
 
 ## Credits
 * Music (Erothyme - Cherry Picking) from [Erothyme Bandcamp](https://erothyme.bandcamp.com)
